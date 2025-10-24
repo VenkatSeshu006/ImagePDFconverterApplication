@@ -1,0 +1,5 @@
+{
+  "name": "PDF to Image Converter",
+  "description": "A fast, professional, and responsive mobile-first web application to convert PDF pages into high-quality images directly in your browser. Select a PDF, and the app will generate downloadable images for each page.",
+  "requestFramePermissions": []
+}

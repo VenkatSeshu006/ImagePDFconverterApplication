@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PDF Image Converter</string>
+    <string name="title_activity_main">PDF Image Converter</string>
+    <string name="package_name">com.aumverse.pdfconverter</string>
+    <string name="custom_url_scheme">com.aumverse.pdfconverter</string>
+</resources>
